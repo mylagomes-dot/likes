@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <style>
+        header{
+            background-color: #112A46;
+            color: #f9fafa;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+        main {
+            color: #112A46;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 16px;
+            display: flex;
+        }
+        Sonic {
+            width: 40px;
+            height: 40px;
+        }
+        bat {
+            width: 900px;
+            height: 900px;
+        }
+       artiaut{
+            font-weight: bold;
+        }
+    </style>
+</head>
+    <body>
+        <header>
+        <h1>Meu blog</h1>
+        <p>Vou compartilhar notícias e curiosidades sobre o mundo geek e nerd.</p>
+        </header>
+        <main>
+            <article>
+            <img src="giphy.webp" alt="Logotipo da rede social que retrata o personagem Sonic." class="Sonic">
+           <div>
+            <h2>Meu primeiro post</h2>
+            <p class="artiaut">Por: Myla</p>
+            <p>Boas-vindas ao meu novo blog! Aqui irei compartilhar notícias sobre cultura pop e curiosidades sobre ciências, artes e jogos.</p>
+            <button>👍 <span>0</span></button>
+            <button>👎 <span>0</span></button>
+        </div>
+        <article>
+            <article>
+        <img src="bat.jpg" alt="Foto que retrata o personagem Batman." class="bat">
+           <div>
+        <h2>Novo filme do Batman</h2>
+            <p>A sequência de "The Batman", estrelada por Robert Pattinson, tem estreia prevista para 30 de setembro de 2027 no Brasil, enquanto a nova trilogia animada "Batman: Knightfall" começa ainda em 2026.
+</p>
+            <button>👍 <span>0</span></button>
+            <button>👎 <span>0</span></button>
+        </div>
+            <article>
+        </main>
+    </body>
+    <script>
+        const botoes = document.querySelectorAll("button");
+
+        botoes.forEach( function(botao){
+            let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+function botaoClicado(){
+            console.log("fui clicado");
+            let texto = botao.querySelector("span");
+            if (curtiu ===false){
+            texto.textContent++;
+            curtiu = true;
+            } else {
+                texto.textContent--;
+                curtiu = false;
+            }
+        }
+
+        })
+
+    </script>
+</html>
